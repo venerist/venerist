@@ -41,13 +41,6 @@ Seorang profesional **Human Resources & General Affairs (HRGA)** dengan latar be
 
 ---
 
-### 📈 GitHub Statistics
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=venerist&show_icons=true&theme=nord&rank_icon=github" alt="Adam's Stats" />
-</p>
-
----
-
 ### 📫 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adam-hrspecialist)
 [![Instagram](https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/a.veneris)
