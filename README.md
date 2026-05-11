@@ -1,5 +1,5 @@
 # Hi, I'm Adam 👋
-### HRGA Professional | Psychology Graduate | HR-Tech Enthusiast
+### HRGA Professional | Psychology Graduate | HR-Tech Developer
 
 <p align="left">
   <img src="https://img.shields.io/badge/Experience-3+%20Years-blue?style=for-the-badge" />
@@ -10,19 +10,20 @@
 ---
 
 ### 📋 About Me
-Seorang profesional **Human Resources & General Affairs (HRGA)** dengan latar belakang pendidikan **Psikologi**. Saya memiliki minat besar dalam mengintegrasikan teknologi ke dalam operasional SDM. Saat ini, saya fokus mengembangkan alat bantu digital untuk otomatisasi administrasi HR.
+Seorang profesional **Human Resources & General Affairs (HRGA)** dengan latar belakang pendidikan **Psikologi**. Saya fokus membangun solusi digital untuk mengotomatisasi ekosistem kerja SDM, mulai dari penggajian hingga analisis data karyawan.
 
-- 🔭 **Current Project:** Mengembangkan HRGA Master Tool menggunakan Python & Streamlit.
+- 🔭 **Current Project:** Mengembangkan **HRGA Master Tool** (Full-stack web app deployed on Vercel).
 - 🎓 **Education:** S1 Psikologi (S.Psi).
 - 💬 **Languages:** Indonesia, English, and learning Mandarin.
 
 ---
 
 ### 🛠️ Tech Stack & Skills
-**Programming & Data:**
-- ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+**Development & Deployment:**
 - ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-- ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+- ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+- ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 **HR Domain:**
 - ![Recruitment](https://img.shields.io/badge/Recruitment-Sourcing-green?style=flat-square)
@@ -31,12 +32,12 @@ Seorang profesional **Human Resources & General Affairs (HRGA)** dengan latar be
 
 ---
 
-### 🚀 Highlighted Repositories
-| Project | Description | Tech |
+### 🚀 Featured Projects
+| Project | Description | Deployment |
 | :--- | :--- | :--- |
-| **[hrga_app](https://github.com/venerist/hrga_app)** | Automasi data kehadiran & lembur. | TS / JS |
-| **[calc_psikologi.py](https://github.com/venerist/calc_psikologi.py)** | Toolkit otomatisasi skoring tes psikologi. | Python |
-| **[mindguide-pro](https://github.com/venerist/mindguide-pro)** | Platform panduan kesehatan mental profesional. | Python |
+| **[hrga_app](https://github.com/venerist/hrga_app)** | Automasi kehadiran, lembur, dan payroll terintegrasi. | **Deployed on Vercel** |
+| **[calc_psikologi.py](https://github.com/venerist/calc_psikologi.py)** | Toolkit otomatisasi skoring tes psikologi & interpretasi data. | Python Script |
+| **[mindguide-pro](https://github.com/venerist/mindguide-pro)** | Platform panduan kesehatan mental untuk lingkungan profesional. | Development |
 
 ---
 
@@ -52,4 +53,4 @@ Seorang profesional **Human Resources & General Affairs (HRGA)** dengan latar be
 [![Instagram](https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/a.veneris)
 
 ---
-*"Blending Psychological Insights with Technical Efficiency."*
+*"Bridging Human Psychology with Modern Web Scalability."*
